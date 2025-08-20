@@ -41,9 +41,7 @@ function App() {
         text-xl px-6 py-4'>
           Get Data
         </button>
-        {/* <div className='images w-4/5 h-4/5 p-4 bg-gray-800 mt-10 flex justify-center items-center flex-col'> */}
           {showAllImages()}
-        {/* </div> */}
       </div>
     </>
   )
